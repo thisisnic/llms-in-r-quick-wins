@@ -1,0 +1,21 @@
+name,adoption_fee,breed,actual_breed,actual_breed_2,age,actual_age,actual_other_dogs,other_dogs
+Boris,300,Mini Schnauzer,Miniature Schnauzer,NA,Adult,Adult,TRUE,NA
+Duke,NA,Potcake,Labrador Retriever,German Shepherd Dog,Young,Young,TRUE,FALSE
+Zac Woof-ron,NA,Red Heeler,Australian Cattle Dog / Blue Heeler,NA,Young,Young,TRUE,TRUE
+NA,NA,NA,American Staffordshire Terrier,Labrador Retriever,Young,Adult,NA,TRUE
+Palang,NA,NA,Shepherd,NA,Adult,Adult,FALSE,NA
+Brooke,NA,Sight-hound mix,Saluki,Greyhound,Young,Adult,FALSE,FALSE
+Tate,275,Cockapoo,Cockapoo,NA,Young,Young,TRUE,TRUE
+Trixie,325,Chihuahua mix,Chihuahua,NA,Young,Young,TRUE,TRUE
+Reba,325,Dachshund,Dachshund,NA,Young,Adult,TRUE,TRUE
+Moric,325,Lab and Hound mix,Labrador Retriever,Hound,Young,Young,TRUE,TRUE
+Bert,325,Chihuahua Mix,Chihuahua,NA,Adult,Adult,TRUE,NA
+Gypsy Girl,325,Chihuahua mix,Chihuahua,NA,Adult,Adult,TRUE,TRUE
+Tiny,325,NA,Chihuahua,Dachshund,Baby,Baby,TRUE,TRUE
+Pepper,325,NA,Labrador Retriever,Terrier,Baby,Baby,TRUE,TRUE
+Roxie,325,Hound,Bloodhound,Black and Tan Coonhound,Baby,Baby,TRUE,TRUE
+Aiden,325,NA,Labrador Retriever,Golden Retriever,Adult,Young,TRUE,TRUE
+Pippin,325,NA,Chihuahua,NA,Young,Young,TRUE,TRUE
+Lamb Chop,325,NA,Chihuahua,NA,Adult,Young,TRUE,TRUE
+Ponce,325,NA,Cattle Dog,Beagle,Baby,Baby,TRUE,TRUE
+Misha,325,NA,Golden Retriever,Labrador Retriever,Baby,Baby,TRUE,TRUE
