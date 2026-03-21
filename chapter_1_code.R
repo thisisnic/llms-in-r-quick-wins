@@ -2,7 +2,7 @@
 
 library(ellmer)
 models_github()
-models_anthropic()
+
 
 # Getting set up
 usethis::edit_r_environ()
